@@ -150,6 +150,11 @@
     config.additions = (config.additions ?? []).filter((a) => a.id !== id);
   }
 
+  function clearAdditions() {
+    if (!config) return;
+    config.additions = [];
+  }
+
   async function openBottleModal() {
     draftLabel = '';
     draftSize = 10;
@@ -333,10 +338,22 @@
 
       <!-- Column 2: Recipe -->
       <section class="col-history" aria-label="Recipe">
-        <h2 class="col-heading">
-          <History size={16} strokeWidth={1.6} aria-hidden="true" />
-          <span>Recipe</span>
-        </h2>
+        <div class="col-head-row">
+          <h2 class="col-heading">
+            <History size={16} strokeWidth={1.6} aria-hidden="true" />
+            <span>Recipe</span>
+          </h2>
+          {#if additions.length > 0}
+            <button
+              type="button"
+              class="btn btn-clear-all"
+              aria-label="Remove all components"
+              onclick={clearAdditions}
+            >
+              <Trash2 size={16} strokeWidth={1.6} aria-hidden="true" />
+            </button>
+          {/if}
+        </div>
 
         <p class="page-total">
           {#if additions.length === 0}
@@ -669,6 +686,20 @@
   .btn-add-sm {
     width: 32px;
     height: 32px;
+  }
+
+  .btn-clear-all {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--ash);
+  }
+
+  .btn-clear-all:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--ink);
   }
 
   .search-box {
