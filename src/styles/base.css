@@ -66,10 +66,6 @@ button, input, select {
   padding: 0 var(--space-md);
 }
 
-.seo-intro {
-  margin: 0 auto var(--space-xl);
-}
-
 .seo-footer {
   margin: var(--space-xxxl) auto 0;
   padding-top: var(--space-xl);

@@ -36,11 +36,8 @@
   });
 
   $effect(() => {
-    const isRecipes = activePage === 'configurazioni';
-    const intro = document.getElementById('seo-intro');
     const footer = document.getElementById('seo-footer');
-    if (intro) intro.hidden = !isRecipes;
-    if (footer) footer.hidden = !isRecipes;
+    if (footer) footer.hidden = activePage !== 'configurazioni';
   });
 </script>
 
