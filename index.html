@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-Juice Calculator</title>
+  <meta name="description" content="Free DIY e-juice calculator for 60ml and 100ml batches. Dose 10ml and 30ml concentrates, nicotine shots, VG and PG carriers with live VG/PG ratio and mg/ml strength.">
+  <meta name="keywords" content="e-juice calculator, e-liquid calculator, DIY vape juice mixer, VG PG ratio calculator, nicotine shot calculator, 60ml 100ml e-liquid recipe">
+  <meta name="author" content="xbvuno">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://xbvuno.github.io/ejuice-calc/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="E-Juice Calculator">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://xbvuno.github.io/ejuice-calc/">
+  <meta property="og:title" content="E-Juice Calculator — DIY E-Liquid VG/PG &amp; Nicotine Mixer">
+  <meta property="og:description" content="Formulate DIY e-liquid batches with exact VG/PG ratios and nicotine strength (mg/ml) for 60ml and 100ml target bottles.">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="E-Juice Calculator — DIY E-Liquid VG/PG &amp; Nicotine Mixer">
+  <meta name="twitter:description" content="Formulate DIY e-liquid batches with exact VG/PG ratios and nicotine strength (mg/ml) for 60ml and 100ml target bottles.">
+
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&display=swap">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "E-Juice Calculator",
+          "url": "https://xbvuno.github.io/ejuice-calc/",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "All",
+          "inLanguage": "en",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "description": "DIY e-liquid formulation calculator for dosing PG/VG carriers, nicotine shots, and flavor concentrates into 60ml and 100ml batches."
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How is the final VG/PG ratio calculated?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Each dosed bottle contributes its own Vegetable Glycerin (VG) and Propylene Glycol (PG) percentage proportionally to its volume, updating the final batch VG/PG ratio in real time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How is final nicotine strength (mg/ml) calculated?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Total nicotine in milligrams from all added nicotine shots is divided by the total dosed liquid volume in milliliters."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <img class="brand-icon" src="./icon.svg" alt="E-Juice Calculator icon" width="24" height="24" />
+        <span class="brand-name">E-Juice Calculator</span>
+      </div>
+      <a
+        class="btn btn-primary github-btn"
+        href="https://github.com/xbvuno/ejuice-calc"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GITHUB
+      </a>
+    </header>
+
+    <main class="main" id="main" aria-live="polite">
+      <section class="page seo-intro" id="seo-intro" aria-label="About E-Juice Calculator">
+        <p class="seo-text">Formulate DIY e-liquid batches with exact VG/PG ratios and nicotine strength (mg/ml) for 60ml and 100ml bottles using 10ml and 30ml concentrates, nicotine shots, and base carriers.</p>
+      </section>
+
+      <div id="app">
+        <noscript>
+          <p class="page page-status">Enable JavaScript to create recipes, dose 10ml/30ml bottles from your shared inventory, and preview your 60ml or 100ml batch.</p>
+        </noscript>
+      </div>
+
+      <footer class="page seo-footer" id="seo-footer" aria-label="DIY E-Liquid Mixing Guide">
+        <h2 class="seo-heading">DIY E-Liquid Formulation</h2>
+        <p class="seo-text">Combine 10ml and 30ml concentrates, 50/50 or pure VG/PG nicotine shots, and carrier bases into 60ml or 100ml target bottles. Final VG/PG balance and nicotine concentration (mg/ml) update automatically as components are dosed.</p>
+      </footer>
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
